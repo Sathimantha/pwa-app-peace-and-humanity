@@ -434,12 +434,11 @@
 <body>
   <div class="install-prompt" id="installPrompt">
     <div class="install-icon">
-      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="48" fill="#000000"/>
-        <path d="M50 15 C 32 15, 18 29, 18 47 C 18 65, 32 79, 50 79 C 68 79, 82 65, 82 47 C 82 29, 68 15, 50 15 Z" fill="none" stroke="#ffffff" stroke-width="3"/>
-        <path d="M50 22 L50 72 M35 37 L65 37 M35 47 L65 47 M35 57 L65 57" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-        <path d="M68 30 L75 23 L82 30" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M30 55 Q 38 68, 50 72 Q 62 68, 70 55" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+        <circle cx="300" cy="300" r="300" fill="#000000"/>
+        <g transform="translate(0,600) scale(0.1,-0.1)" fill="#ffffff">
+          <path d="M2755 5990 c-419 -34 -853 -166 -1212 -368 -725 -408 -1243 -1079 -1448 -1877 -367 -1429 364 -2917 1721 -3500 237 -102 521 -181 799 -221 166 -25 600 -25 765 -1 905 133 1643 597 2135 1343 356 540 531 1233 475 1874 -55 620 -274 1167 -659 1645 -480 597 -1167 981 -1946 1090 -130 18 -489 27 -630 15z"/>
+        </g>
       </svg>
     </div>
     <div class="install-text">
@@ -455,12 +454,11 @@
   <div class="header">
     <div class="header-content">
       <div class="logo">
-        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="50" cy="50" r="48" fill="#000000"/>
-          <path d="M50 15 C 32 15, 18 29, 18 47 C 18 65, 32 79, 50 79 C 68 79, 82 65, 82 47 C 82 29, 68 15, 50 15 Z" fill="none" stroke="#ffffff" stroke-width="3"/>
-          <path d="M50 22 L50 72 M35 37 L65 37 M35 47 L65 47 M35 57 L65 57" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-          <path d="M68 30 L75 23 L82 30" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M30 55 Q 38 68, 50 72 Q 62 68, 70 55" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+          <circle cx="300" cy="300" r="300" fill="#000000"/>
+          <g transform="translate(0,600) scale(0.1,-0.1)" fill="#ffffff">
+            <path d="M2755 5990 c-419 -34 -853 -166 -1212 -368 -725 -408 -1243 -1079 -1448 -1877 -367 -1429 364 -2917 1721 -3500 237 -102 521 -181 799 -221 166 -25 600 -25 765 -1 905 133 1643 597 2135 1343 356 540 531 1233 475 1874 -55 620 -274 1167 -659 1645 -480 597 -1167 981 -1946 1090 -130 18 -489 27 -630 15z"/>
+          </g>
         </svg>
       </div>
       <div class="header-text">
@@ -551,7 +549,7 @@
       navigator.serviceWorker.register(URL.createObjectURL(blob));
     }
 
-    // Manifest generation
+    // Manifest generation (using your exact original path)
     const manifest = {
       name: "Peace and Humanity Appeals",
       short_name: "P&H Appeals",
@@ -560,7 +558,7 @@
       background_color: "#0f0f0f",
       theme_color: "#0f0f0f",
       icons: [{
-        src: "data:image/svg+xml;base64," + btoa('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#000000"/><path d="M50 15 C 32 15, 18 29, 18 47 C 18 65, 32 79, 50 79 C 68 79, 82 65, 82 47 C 82 29, 68 15, 50 15 Z" fill="none" stroke="#ffffff" stroke-width="3"/><path d="M50 22 L50 72 M35 37 L65 37 M35 47 L65 47 M35 57 L65 57" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/><path d="M68 30 L75 23 L82 30" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 55 Q 38 68, 50 72 Q 62 68, 70 55" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></svg>'),
+        src: "data:image/svg+xml;base64," + btoa('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><circle cx="300" cy="300" r="300" fill="#000000"/><g transform="translate(0,600) scale(0.1,-0.1)" fill="#ffffff"><path d="M2755 5990 c-419 -34 -853 -166 -1212 -368 -725 -408 -1243 -1079 -1448 -1877 -367 -1429 364 -2917 1721 -3500 237 -102 521 -181 799 -221 166 -25 600 -25 765 -1 905 133 1643 597 2135 1343 356 540 531 1233 475 1874 -55 620 -274 1167 -659 1645 -480 597 -1167 981 -1946 1090 -130 18 -489 27 -630 15z"/></g></svg>'),
         sizes: "512x512",
         type: "image/svg+xml"
       }]
