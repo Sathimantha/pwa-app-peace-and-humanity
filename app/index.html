@@ -70,7 +70,7 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      padding: 8px;
+      padding: 4px;
     }
 
     .install-icon svg {
@@ -155,7 +155,7 @@
       height: 48px;
       background: #000;
       border-radius: 50%;
-      padding: 8px;
+      padding: 4px;
       flex-shrink: 0;
       filter: drop-shadow(0 2px 8px #00ff9d33);
       transition: filter 0.3s ease;
@@ -436,8 +436,26 @@
     <div class="install-icon">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
         <circle cx="300" cy="300" r="300" fill="#000000"/>
-        <g transform="translate(0,600) scale(0.1,-0.1)" fill="#ffffff">
-          <path d="M2755 5990 c-419 -34 -853 -166 -1212 -368 -725 -408 -1243 -1079 -1448 -1877 -367 -1429 364 -2917 1721 -3500 237 -102 521 -181 799 -221 166 -25 600 -25 765 -1 905 133 1643 597 2135 1343 356 540 531 1233 475 1874 -55 620 -274 1167 -659 1645 -480 597 -1167 981 -1946 1090 -130 18 -489 27 -630 15z"/>
+        <g fill="#ffffff">
+          <path d="M 300 100 
+                   C 180 100, 100 220, 100 340 
+                   C 100 460, 180 580, 300 580 
+                   C 420 580, 500 460, 500 340 
+                   C 500 220, 420 100, 300 100 Z
+                   M 300 160 
+                   L 300 520 
+                   M 220 260 
+                   L 380 260 
+                   M 220 340 
+                   L 380 340 
+                   M 220 420 
+                   L 380 420 
+                   M 420 240 
+                   L 460 200 
+                   L 500 240 
+                   M 180 420 
+                   Q 240 500, 300 520 
+                   Q 360 500, 420 420"/>
         </g>
       </svg>
     </div>
@@ -456,8 +474,26 @@
       <div class="logo">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
           <circle cx="300" cy="300" r="300" fill="#000000"/>
-          <g transform="translate(0,600) scale(0.1,-0.1)" fill="#ffffff">
-            <path d="M2755 5990 c-419 -34 -853 -166 -1212 -368 -725 -408 -1243 -1079 -1448 -1877 -367 -1429 364 -2917 1721 -3500 237 -102 521 -181 799 -221 166 -25 600 -25 765 -1 905 133 1643 597 2135 1343 356 540 531 1233 475 1874 -55 620 -274 1167 -659 1645 -480 597 -1167 981 -1946 1090 -130 18 -489 27 -630 15z"/>
+          <g fill="#ffffff">
+            <path d="M 300 100 
+                     C 180 100, 100 220, 100 340 
+                     C 100 460, 180 580, 300 580 
+                     C 420 580, 500 460, 500 340 
+                     C 500 220, 420 100, 300 100 Z
+                     M 300 160 
+                     L 300 520 
+                     M 220 260 
+                     L 380 260 
+                     M 220 340 
+                     L 380 340 
+                     M 220 420 
+                     L 380 420 
+                     M 420 240 
+                     L 460 200 
+                     L 500 240 
+                     M 180 420 
+                     Q 240 500, 300 520 
+                     Q 360 500, 420 420"/>
           </g>
         </svg>
       </div>
@@ -549,7 +585,7 @@
       navigator.serviceWorker.register(URL.createObjectURL(blob));
     }
 
-    // Manifest generation (using your exact original path)
+    // Manifest generation with fixed visible dove
     const manifest = {
       name: "Peace and Humanity Appeals",
       short_name: "P&H Appeals",
@@ -558,7 +594,7 @@
       background_color: "#0f0f0f",
       theme_color: "#0f0f0f",
       icons: [{
-        src: "data:image/svg+xml;base64," + btoa('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><circle cx="300" cy="300" r="300" fill="#000000"/><g transform="translate(0,600) scale(0.1,-0.1)" fill="#ffffff"><path d="M2755 5990 c-419 -34 -853 -166 -1212 -368 -725 -408 -1243 -1079 -1448 -1877 -367 -1429 364 -2917 1721 -3500 237 -102 521 -181 799 -221 166 -25 600 -25 765 -1 905 133 1643 597 2135 1343 356 540 531 1233 475 1874 -55 620 -274 1167 -659 1645 -480 597 -1167 981 -1946 1090 -130 18 -489 27 -630 15z"/></g></svg>'),
+        src: "data:image/svg+xml;base64," + btoa('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><circle cx="300" cy="300" r="300" fill="#000000"/><g fill="#ffffff"><path d="M 300 100 C 180 100, 100 220, 100 340 C 100 460, 180 580, 300 580 C 420 580, 500 460, 500 340 C 500 220, 420 100, 300 100 Z M 300 160 L 300 520 M 220 260 L 380 260 M 220 340 L 380 340 M 220 420 L 380 420 M 420 240 L 460 200 L 500 240 M 180 420 Q 240 500, 300 520 Q 360 500, 420 420"/></g></svg>'),
         sizes: "512x512",
         type: "image/svg+xml"
       }]
